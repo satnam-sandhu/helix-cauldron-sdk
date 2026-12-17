@@ -1,0 +1,27 @@
+{
+  "name": "@helix/cauldron",
+  "version": "0.1.0",
+  "description": "Helix Cauldron client for the browser and Node: track, identify, and exposure events.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "exports": {
+    ".": "./cauldron.ts"
+  },
+  "files": [
+    "cauldron.ts",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/satnam-sandhu/helix-cauldron-sdk.git"
+  },
+  "scripts": {
+    "test": "node --test cauldron.test.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
