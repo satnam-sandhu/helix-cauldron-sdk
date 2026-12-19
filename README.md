@@ -1,17 +1,17 @@
-# @helix/cauldron
+# helix-cauldron
 
 Helix Cauldron client for the browser and for Node. One file, no runtime dependencies.
 
 ## Install
 
 ```bash
-npm install @helix/cauldron
+npm install helix-cauldron
 ```
 
 ## Usage
 
 ```ts
-import { createClient } from "@helix/cauldron"
+import { createClient } from "helix-cauldron"
 
 const client = createClient({
   key: process.env.CAULDRON_KEY!,

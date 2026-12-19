@@ -1,5 +1,5 @@
 {
-  "name": "@helix/cauldron",
+  "name": "helix-cauldron",
   "version": "0.1.0",
   "description": "Helix Cauldron client for the browser and Node: track, identify, and exposure events.",
   "license": "UNLICENSED",
